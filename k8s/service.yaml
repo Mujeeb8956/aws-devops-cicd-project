@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: aws-devops-cicd-project
+  namespace: default
+spec:
+  type: ClusterIP
+  selector:
+    app: aws-devops-cicd-project
+  ports:
+    - name: http
+      protocol: TCP
+      port: 80
+      targetPort: 8081
